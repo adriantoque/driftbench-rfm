@@ -204,11 +204,14 @@ telemetry**, and writes a **stage-level hash** into
 
 | ID | Artifact | Status |
 |---|---|---|
-| **W1-A** | Concept proposal (Google Docs editor link + PDF) | [x] |
-| **W1-B** | Dataset feasibility pack (PDF + permitted sample/link) | [x] |
-| **W1-C** | Reuse and technology assessment (PDF / proposal section) | [x] |
-| **W1-D** | Project control artifacts (this repo + PDFs/CSVs) | [x] |
-| **W1-E** | Weekly report (completed editable template, PDF) | [x] |
+| **W1-A** | Concept proposal (Google Docs editor link + PDF) | [✓] |
+| **W1-B** | Dataset feasibility pack (PDF + permitted sample/link) | [✓] |
+| **W1-C** | Reuse and technology assessment (PDF / proposal section) | [✓] |
+| **W1-D** | Project control artifacts (this repo + PDFs/CSVs) | [✓] |
+| **W1-E** | Weekly report (completed editable template, PDF) | [✓] |
+all deliverables are passed in ilearnu
+note:
+W1-D and W1-E were not passed through ilearnu as both deliverables are inside the provided GDRIVE link files
 
 > Update the checkboxes as each deliverable is uploaded to iLearnU.
 
@@ -276,7 +279,7 @@ This project is an academic course deliverable. Code license
 
 | Role | Member | GitHub |
 |---|---|---|
-| Data Science Lead | Marasigan, Jesus Emanuel  | [@handle] |
+| Data Science Lead | Marasigan, Jesus Emanuel  | jesusmarasigan88@gmail.com |
 | Software Engineering Lead | Toque, Adrian M. | adriantoque18@gmail.com |
 
 **Repository:** https://github.com/adriantoque/driftbench-rfm.git
