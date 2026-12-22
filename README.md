@@ -12,7 +12,7 @@ hashed, and auditable.
 | | |
 |---|---|
 | **Dataset** | UCI Online Retail.xlsx — 541,909 raw rows → 397,884 valid RFM rows across 4,338 customers |
-| **Institution** | Laguna University — [Course Code] |
+| **Institution** | Laguna University — CS 3217 |
 | **Status** | Week 1 — Proposal & Repo Foundation |
 | **Tag** | `w1-d` |
 
@@ -204,11 +204,11 @@ telemetry**, and writes a **stage-level hash** into
 
 | ID | Artifact | Status |
 |---|---|---|
-| **W1-A** | Concept proposal (Google Docs editor link + PDF) | [ ] |
-| **W1-B** | Dataset feasibility pack (PDF + permitted sample/link) | [ ] |
-| **W1-C** | Reuse and technology assessment (PDF / proposal section) | [ ] |
+| **W1-A** | Concept proposal (Google Docs editor link + PDF) | [x] |
+| **W1-B** | Dataset feasibility pack (PDF + permitted sample/link) | [x] |
+| **W1-C** | Reuse and technology assessment (PDF / proposal section) | [x] |
 | **W1-D** | Project control artifacts (this repo + PDFs/CSVs) | [x] |
-| **W1-E** | Weekly report (completed editable template, PDF) | [ ] |
+| **W1-E** | Weekly report (completed editable template, PDF) | [x] |
 
 > Update the checkboxes as each deliverable is uploaded to iLearnU.
 
@@ -277,6 +277,6 @@ This project is an academic course deliverable. Code license
 | Role | Member | GitHub |
 |---|---|---|
 | Data Science Lead | Marasigan, Jesus Emanuel  | [@handle] |
-| Software Engineering Lead | Toque, Adrian M. | [@handle] |
+| Software Engineering Lead | Toque, Adrian M. | adriantoque18@gmail.com |
 
 **Repository:** https://github.com/adriantoque/driftbench-rfm.git
