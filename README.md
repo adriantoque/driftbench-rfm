@@ -91,7 +91,7 @@ Five layers: **Frontend SPA → FastAPI orchestration → Celery worker compute
 → PostgreSQL metadata → MinIO artifact store**, with **Redis** backing the
 queue and hot-read cache.
 
-![Architecture](docs/architecture.png)
+![Architecture](docs/architecture.md)
 
 | Service | Tech | Role | Port (planned) |
 |---|---|---|---|
