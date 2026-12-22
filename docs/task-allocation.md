@@ -27,9 +27,9 @@ on the same module. Cross-review is mandatory for every phase gate.
 | Frontend SPA | `frontend/src/**` | **SE Lead** | DS Lead |
 | CI & tests | `tests/`, CI workflow | **SE Lead** | DS Lead |
 | **Shared (both)** | | | |
-| W1-A concept proposal | Google Doc + PDF | Both | — |
+| W1-A concept proposal | Google Doc + PDF | Both | DS Lead |
 | W1-D control artifacts | `docs/*` | Both | — |
-| W1-E weekly report | PDF | Both | — |
+| W1-E weekly report | PDF | Both | DS Lead |
 | Architecture sketch | `docs/architecture.md` | SE Lead | DS Lead |
 | Risk register | `docs/risks.csv` | Both | — |
 | Phase 6 rehearsal & defense | Demo + final tag | Both (each defends own modules) | — |
